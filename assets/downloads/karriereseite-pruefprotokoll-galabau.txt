@@ -1,0 +1,106 @@
+GREENFIELD DIGITAL – PRÜFPROTOKOLL KARRIERESEITE
+Stand: 22. Dezember 2026
+Zum Artikel: https://www.greenfield-digital.de/blog-karriereseite-galabau.html
+
+ZIEL
+Den tatsächlichen Weg von einer Anzeige oder Empfehlung bis zum Eingang
+bei der zuständigen Person prüfen. Dieser Bogen ist eine eigene redaktionelle
+Arbeitshilfe, keine dokumentierte Kundenprüfung oder Erfolgsgarantie.
+Lokal bearbeiten. Keine echten Bewerberdaten in dieses Protokoll eintragen.
+
+1. TEST VORBEREITEN
+Datum / prüfende Person:
+Gesuchte Stelle:
+Ist diese Stelle tatsächlich offen? Ja / Nein / Ungeklärt
+Einstiegslink (Anzeige, Stellenportal oder Social-Media-Profil):
+Tatsächlich geöffnete Zielseite:
+Gerät / Bildschirmbreite:
+Browser bzw. Social-Media-App:
+Zuständige Person für Website/Formular:
+Zuständige Person für den Bewerbungseingang:
+Vereinbarter Testweg / Testumgebung:
+Welche automatischen Folgeaktionen müssen beim Test berücksichtigt werden?
+
+Vor einem Versand mit dem Büro abstimmen. Nur vorgesehene Testdaten nutzen,
+Test klar kennzeichnen; keine erfundenen Bewerberprofile in den Auswahlprozess
+geben. Bestätigung UND Eingang prüfen, danach Testdaten nach internem Ablauf
+bereinigen. Bei unklaren Folgeaktionen zunächst nur bis vor das Absenden testen.
+
+2. ANGEBOT ABGLEICHEN
+Status je Zeile: sichtbar / unklar / fehlt / nicht zutreffend
+Notiere jeweils den genauen Abschnitt oder die fehlende Information.
+
+[ ] Rolle in Anzeige und Zielseite identisch:
+[ ] Drei typische Aufgaben und Grad der Verantwortung verständlich:
+[ ] Treffpunkt, Region und Organisation der Baustellenfahrten erklärt:
+[ ] Tatsächliches Arbeitszeitmodell erläutert:
+[ ] Voraussetzungen von Einarbeitung getrennt:
+[ ] Angebot und Konditionen mit zuständiger Person abgestimmt:
+[ ] Bei Gehaltsangaben: Zeitraum, Stundenumfang und Einordnung klar:
+[ ] Kontaktperson und nächster Schritt erkennbar:
+[ ] Bild und Text passen zur ausgeschriebenen Tätigkeit:
+[ ] Aussagen und Aufnahmen sind echt und freigegeben:
+
+3. KONTAKTWEG PRÜFEN
+Status je Zeile: funktioniert / Fehler / noch nicht geprüft
+Ein offener Prüfpunkt ist kein bestandener Test.
+
+[ ] Aufgaben und Kontakt sind auch ohne Video und Ton verständlich:
+[ ] Der tatsächliche Einstiegslink öffnet die richtige Stelle:
+[ ] Smartphoneansicht ohne störendes seitliches Scrollen:
+[ ] Kontaktbutton erreichbar, auch mit Banner und Bildschirmtastatur:
+[ ] Pflichtfelder klar beschriftet und für den Erstkontakt nötig:
+[ ] Leeres Pflichtfeld erzeugt verständlichen Fehlerhinweis:
+[ ] Gültige Eingaben bleiben nach einer Fehlermeldung erhalten:
+[ ] Falls erforderlich: Upload mit erlaubtem Dateityp funktioniert mobil:
+[ ] Kontaktweg lässt sich auch per Tastatur bedienen:
+[ ] Vereinbarter Testversand zeigt eine eindeutige Bestätigung:
+[ ] Testeingang im vorgesehenen Postfach/System tatsächlich bestätigt:
+[ ] Richtige Stelle und zuständige Person sind zugeordnet:
+
+4. ALTEN STAND AUSSCHLIESSEN
+[ ] Alte Direktlinks für besetzte Rollen zeigen einen eindeutigen Status:
+[ ] Geschlossene Stellen fordern nicht weiter zur regulären Bewerbung auf:
+[ ] Technische Jobdaten geschlossener Rollen geprüft, falls verwendet:
+[ ] Veraltete Angebote in Stellenportalen und aktiven Anzeigen abgeglichen:
+
+5. FEHLERKARTE – FÜR JEDE HÜRDE KOPIEREN
+Fehlernummer:
+URL / Gerät / Einstieg:
+Schritte, mit denen der Fehler reproduzierbar ist:
+Erwartetes Verhalten:
+Tatsächlich beobachtetes Verhalten:
+Beleg (z. B. Screenshot ohne personenbezogene Daten):
+Priorität:
+  A = Kontakt blockiert, falsche/geschlossene Stelle oder fehlender Eingang
+  B = Entscheidungsinformation unklar oder Arbeitgeberaussage unbelegt
+  C = Idee für ein späteres Motiv-/Text-Experiment
+Konkrete Korrektur:
+Verantwortlich:
+Erledigen bis:
+Nachprüfung am / durch:
+Ergebnis der Nachprüfung:
+
+FIKTIVES BEISPIEL
+Schritte: Pflegeanzeige öffnen, Bewerbungsbutton anklicken.
+Erwartet: Details und Kontakt zur Pflegestelle.
+Beobachtet: Allgemeine Leistungsseite für Gartenkunden.
+Priorität: A.
+Korrektur: Zieladresse auf die aktuelle Pflegestelle ändern.
+Nachprüfung: Den Weg erneut von der tatsächlichen Anzeige aus öffnen.
+Dies beschreibt keinen konkreten Kundenfall.
+
+6. FREIGABE
+Offene A-Punkte (vor zusätzlicher Werbung lösen):
+Offene B-Punkte mit Verantwortlichen und Terminen:
+Spätere C-Ideen:
+Bestätigung des Testeingangs durch:
+Freigabe der Stelleninhalte durch:
+Nächste Prüfung am / Anlass:
+
+AUSWERTUNG
+Keine allgemeine Bewerbungsquote als Erfolgsnachweis verwenden.
+Wenn verlässliche, datenschutzgerecht erhobene Daten vorliegen, nur dieselbe
+Stelle und denselben Zeitraum vergleichen: Anzeigenklicks, geladene Seite,
+begonnener Kontakt, eingegangene Bewerbung, passendes Gespräch.
+Die Zahlen beschreiben den Verlauf; Gründe durch Tests und Rückfragen klären.
